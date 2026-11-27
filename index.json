@@ -1,0 +1,138 @@
+{
+  "atualizado_em": "2026-11-27T17:01:32-03:00",
+  "cidades": [
+    {
+      "nome": "Cotia",
+      "pasta": "cotia",
+      "arquivo": "cotia/dashboard-manutencao-data.js",
+      "total_fechamentos": 5660,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Fernandes Pinheiro",
+      "pasta": "fernandes-pinheiro",
+      "arquivo": "fernandes-pinheiro/dashboard-manutencao-data.js",
+      "total_fechamentos": 49,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Francisco Beltrão",
+      "pasta": "francisco-beltrao",
+      "arquivo": "francisco-beltrao/dashboard-manutencao-data.js",
+      "total_fechamentos": 2074,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Guarapuava",
+      "pasta": "guarapuava",
+      "arquivo": "guarapuava/dashboard-manutencao-data.js",
+      "total_fechamentos": 1758,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Hortolândia",
+      "pasta": "hortolandia",
+      "arquivo": "hortolandia/dashboard-manutencao-data.js",
+      "total_fechamentos": 2540,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Inácio Martins",
+      "pasta": "inacio-martins",
+      "arquivo": "inacio-martins/dashboard-manutencao-data.js",
+      "total_fechamentos": 170,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Irati",
+      "pasta": "irati",
+      "arquivo": "irati/dashboard-manutencao-data.js",
+      "total_fechamentos": 1372,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Itapecerica da Serra",
+      "pasta": "itapecerica-da-serra",
+      "arquivo": "itapecerica-da-serra/dashboard-manutencao-data.js",
+      "total_fechamentos": 2722,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Itatiba",
+      "pasta": "itatiba",
+      "arquivo": "itatiba/dashboard-manutencao-data.js",
+      "total_fechamentos": 1658,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Laranjeiras",
+      "pasta": "laranjeiras",
+      "arquivo": "laranjeiras/dashboard-manutencao-data.js",
+      "total_fechamentos": 158,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Mallet",
+      "pasta": "mallet",
+      "arquivo": "mallet/dashboard-manutencao-data.js",
+      "total_fechamentos": 250,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Nova Odessa",
+      "pasta": "nova-odessa",
+      "arquivo": "nova-odessa/dashboard-manutencao-data.js",
+      "total_fechamentos": 1144,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Palotina",
+      "pasta": "palotina",
+      "arquivo": "palotina/dashboard-manutencao-data.js",
+      "total_fechamentos": 347,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Rebouças",
+      "pasta": "reboucas",
+      "arquivo": "reboucas/dashboard-manutencao-data.js",
+      "total_fechamentos": 167,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Sapucaia do Sul",
+      "pasta": "sapucaia-do-sul",
+      "arquivo": "sapucaia-do-sul/dashboard-manutencao-data.js",
+      "total_fechamentos": 819,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Socorro",
+      "pasta": "socorro",
+      "arquivo": "socorro/dashboard-manutencao-data.js",
+      "total_fechamentos": 585,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Sumaré",
+      "pasta": "sumare",
+      "arquivo": "sumare/dashboard-manutencao-data.js",
+      "total_fechamentos": 1124,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Teixeira Soares",
+      "pasta": "teixeira-soares",
+      "arquivo": "teixeira-soares/dashboard-manutencao-data.js",
+      "total_fechamentos": 127,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    },
+    {
+      "nome": "Toledo",
+      "pasta": "toledo",
+      "arquivo": "toledo/dashboard-manutencao-data.js",
+      "total_fechamentos": 2757,
+      "atualizado_em": "2026-11-27T17:01:32-03:00"
+    }
+  ]
+}
