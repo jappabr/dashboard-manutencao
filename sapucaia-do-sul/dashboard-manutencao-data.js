@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Sapucaia do Sul",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "30/10/2026 13:39",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 12123.",
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "30/11/2026 21:17",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 12123.",
     "ignoredObraRows": 12123
   },
   "summary": {
-    "totalClosed": 819,
-    "ordersClosed": 172,
-    "inspectionsClosed": 647,
-    "onTimeClosed": 819,
+    "totalClosed": 963,
+    "ordersClosed": 201,
+    "inspectionsClosed": 762,
+    "onTimeClosed": 963,
     "lateClosed": 0,
     "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 647,
-    "latestMonthClosed": 197
+    "topOriginValue": 762,
+    "latestMonthClosed": 144
   },
   "monthlyRows": [
     {
@@ -213,9 +213,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "origins": {
         "WhatsApp": 0,
         "Ronda": 97,
-        "Call Center": 20,
+        "Call Center": 19,
         "Prefeitura": 0,
-        "Site": 10,
+        "Site": 11,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -273,9 +273,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "origins": {
         "WhatsApp": 0,
         "Ronda": 91,
-        "Call Center": 11,
+        "Call Center": 12,
         "Prefeitura": 0,
-        "Site": 26,
+        "Site": 25,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -320,59 +320,89 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 144,
+      "ordersClosed": 29,
+      "inspectionsClosed": 115,
+      "onTime": 144,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 0,
+        "Ronda": 115,
+        "Call Center": 10,
+        "Prefeitura": 0,
+        "Site": 19,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Rele queimado",
-      "value": 344
+      "value": 397
     },
     {
       "name": "Conex\u00e3o",
-      "value": 317
-    },
-    {
-      "name": "Led queimada",
-      "value": 111
+      "value": 362
     },
     {
       "name": "Cabo partido",
-      "value": 105
+      "value": 137
+    },
+    {
+      "name": "Led queimada",
+      "value": 125
     },
     {
       "name": "L\u00e2mpada acesa",
-      "value": 103
+      "value": 118
     },
     {
       "name": "Encontrado normal",
-      "value": 28
+      "value": 36
     },
     {
       "name": "Outros",
-      "value": 16
+      "value": 17
     },
     {
       "name": "Luminaria quebrada / vandalismo",
-      "value": 10
+      "value": 13
     },
     {
       "name": "Lampada queimada",
-      "value": 5
+      "value": 6
     },
     {
       "name": "Nao informado",
-      "value": 4
+      "value": 5
     }
   ],
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 815
+      "value": 958
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 4
+      "value": 5
     }
   ],
   "materials": {

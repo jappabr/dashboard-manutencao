@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - In\u00e1cio Martins",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "23/10/2026 21:16",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 714.",
-    "ignoredObraRows": 714
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "19/11/2026 15:45",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 1034.",
+    "ignoredObraRows": 1034
   },
   "summary": {
-    "totalClosed": 170,
-    "ordersClosed": 88,
-    "inspectionsClosed": 82,
-    "onTimeClosed": 166,
+    "totalClosed": 175,
+    "ordersClosed": 90,
+    "inspectionsClosed": 85,
+    "onTimeClosed": 171,
     "lateClosed": 4,
-    "onTimePct": 97.6,
+    "onTimePct": 97.7,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 107,
-    "latestMonthClosed": 8
+    "topOriginValue": 110,
+    "latestMonthClosed": 5
   },
   "monthlyRows": [
     {
@@ -207,9 +207,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 22,
       "ordersClosed": 14,
       "inspectionsClosed": 8,
-      "onTime": 21,
-      "late": 1,
-      "slaPct": 95.5,
+      "onTime": 20,
+      "late": 2,
+      "slaPct": 90.9,
       "origins": {
         "WhatsApp": 8,
         "Ronda": 8,
@@ -267,9 +267,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 21,
       "ordersClosed": 10,
       "inspectionsClosed": 11,
-      "onTime": 19,
-      "late": 2,
-      "slaPct": 90.5,
+      "onTime": 20,
+      "late": 1,
+      "slaPct": 95.2,
       "origins": {
         "WhatsApp": 6,
         "Ronda": 11,
@@ -320,13 +320,43 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 5,
+      "ordersClosed": 2,
+      "inspectionsClosed": 3,
+      "onTime": 5,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 2,
+        "Ronda": 3,
+        "Call Center": 0,
+        "Prefeitura": 0,
+        "Site": 0,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Outros",
-      "value": 108
+      "value": 110
     },
     {
       "name": "Rele queimado",
@@ -334,11 +364,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     },
     {
       "name": "Conex\u00e3o",
-      "value": 19
+      "value": 20
     },
     {
       "name": "Led queimada",
-      "value": 12
+      "value": 13
     },
     {
       "name": "Lampada queimada",
@@ -359,16 +389,20 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     {
       "name": "Cabo partido",
       "value": 1
+    },
+    {
+      "name": "L\u00e2mpada acesa",
+      "value": 1
     }
   ],
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 163
+      "value": 166
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 7
+      "value": 9
     }
   ],
   "materials": {

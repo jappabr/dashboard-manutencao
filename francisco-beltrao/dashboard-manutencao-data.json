@@ -2,23 +2,23 @@
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Francisco Beltr\u00e3o",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "31/10/2026 10:06",
-    "coverageNote": "Fechamentos registrados em Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 2191.",
-    "ignoredObraRows": 2191
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "30/11/2026 20:39",
+    "coverageNote": "Fechamentos registrados em Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 3372.",
+    "ignoredObraRows": 3372
   },
   "summary": {
-    "totalClosed": 2074,
-    "ordersClosed": 1332,
-    "inspectionsClosed": 742,
-    "onTimeClosed": 1929,
-    "lateClosed": 145,
-    "onTimePct": 93.0,
+    "totalClosed": 2412,
+    "ordersClosed": 1560,
+    "inspectionsClosed": 852,
+    "onTimeClosed": 2262,
+    "lateClosed": 150,
+    "onTimePct": 93.8,
     "uniqueNeighborhoods": 0,
     "topOriginName": "WhatsApp",
-    "topOriginValue": 977,
-    "latestMonthClosed": 386
+    "topOriginValue": 1136,
+    "latestMonthClosed": 338
   },
   "monthlyRows": [
     {
@@ -151,9 +151,9 @@
       "late": 94,
       "slaPct": 69.9,
       "origins": {
-        "WhatsApp": 125,
+        "WhatsApp": 124,
         "Ronda": 131,
-        "Call Center": 26,
+        "Call Center": 27,
         "Prefeitura": 24,
         "Site": 6,
         "Outros": 0,
@@ -207,13 +207,13 @@
       "totalClosed": 416,
       "ordersClosed": 231,
       "inspectionsClosed": 185,
-      "onTime": 414,
-      "late": 2,
-      "slaPct": 99.5,
+      "onTime": 412,
+      "late": 4,
+      "slaPct": 99.0,
       "origins": {
-        "WhatsApp": 167,
+        "WhatsApp": 166,
         "Ronda": 185,
-        "Call Center": 30,
+        "Call Center": 31,
         "Prefeitura": 0,
         "Site": 34,
         "Outros": 0,
@@ -237,9 +237,9 @@
       "totalClosed": 361,
       "ordersClosed": 222,
       "inspectionsClosed": 139,
-      "onTime": 359,
-      "late": 2,
-      "slaPct": 99.4,
+      "onTime": 357,
+      "late": 4,
+      "slaPct": 98.9,
       "origins": {
         "WhatsApp": 161,
         "Ronda": 139,
@@ -273,9 +273,9 @@
       "origins": {
         "WhatsApp": 186,
         "Ronda": 63,
-        "Call Center": 29,
+        "Call Center": 28,
         "Prefeitura": 3,
-        "Site": 38,
+        "Site": 39,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -320,45 +320,75 @@
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 338,
+      "ordersClosed": 228,
+      "inspectionsClosed": 110,
+      "onTime": 337,
+      "late": 1,
+      "slaPct": 99.7,
+      "origins": {
+        "WhatsApp": 161,
+        "Ronda": 110,
+        "Call Center": 20,
+        "Prefeitura": 13,
+        "Site": 34,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Rele queimado",
-      "value": 674
+      "value": 774
     },
     {
       "name": "Reator queimado",
-      "value": 613
+      "value": 738
     },
     {
       "name": "Lampada queimada",
-      "value": 556
+      "value": 647
     },
     {
       "name": "L\u00e2mpada acesa",
-      "value": 298
+      "value": 330
     },
     {
       "name": "Encontrado normal",
-      "value": 229
+      "value": 276
     },
     {
       "name": "Conex\u00e3o",
-      "value": 157
+      "value": 180
     },
     {
       "name": "Cabo partido",
-      "value": 141
+      "value": 157
     },
     {
       "name": "Outros",
-      "value": 90
+      "value": 102
     },
     {
       "name": "Led queimada",
-      "value": 72
+      "value": 77
     },
     {
       "name": "Nao informado",
@@ -368,11 +398,11 @@
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 2024
+      "value": 2360
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 50
+      "value": 52
     }
   ],
   "materials": {

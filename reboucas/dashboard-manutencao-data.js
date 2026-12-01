@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Rebou\u00e7as",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "30/10/2026 23:39",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 873.",
-    "ignoredObraRows": 873
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "30/11/2026 11:27",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 879.",
+    "ignoredObraRows": 879
   },
   "summary": {
-    "totalClosed": 167,
+    "totalClosed": 209,
     "ordersClosed": 7,
-    "inspectionsClosed": 160,
-    "onTimeClosed": 167,
+    "inspectionsClosed": 202,
+    "onTimeClosed": 209,
     "lateClosed": 0,
     "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 160,
-    "latestMonthClosed": 39
+    "topOriginValue": 202,
+    "latestMonthClosed": 42
   },
   "monthlyRows": [
     {
@@ -320,33 +320,63 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 42,
+      "ordersClosed": 0,
+      "inspectionsClosed": 42,
+      "onTime": 42,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 0,
+        "Ronda": 42,
+        "Call Center": 0,
+        "Prefeitura": 0,
+        "Site": 0,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Outros",
-      "value": 117
+      "value": 136
     },
     {
       "name": "Led queimada",
-      "value": 24
+      "value": 36
     },
     {
       "name": "Conex\u00e3o",
-      "value": 19
-    },
-    {
-      "name": "Encontrado normal",
-      "value": 9
+      "value": 22
     },
     {
       "name": "Rele queimado",
-      "value": 6
+      "value": 12
+    },
+    {
+      "name": "Encontrado normal",
+      "value": 11
     },
     {
       "name": "Lampada queimada",
-      "value": 2
+      "value": 3
     },
     {
       "name": "L\u00e2mpada acesa",
@@ -360,7 +390,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 167
+      "value": 209
     }
   ],
   "materials": {

@@ -2,23 +2,23 @@
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Fernandes Pinheiro",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "28/10/2026 11:34",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 90.",
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "12/11/2026 22:08",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 90.",
     "ignoredObraRows": 90
   },
   "summary": {
-    "totalClosed": 49,
-    "ordersClosed": 15,
-    "inspectionsClosed": 34,
-    "onTimeClosed": 49,
+    "totalClosed": 66,
+    "ordersClosed": 16,
+    "inspectionsClosed": 50,
+    "onTimeClosed": 66,
     "lateClosed": 0,
     "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 41,
-    "latestMonthClosed": 2
+    "topOriginValue": 57,
+    "latestMonthClosed": 17
   },
   "monthlyRows": [
     {
@@ -320,25 +320,55 @@
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 17,
+      "ordersClosed": 1,
+      "inspectionsClosed": 16,
+      "onTime": 17,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 0,
+        "Ronda": 16,
+        "Call Center": 0,
+        "Prefeitura": 1,
+        "Site": 0,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Outros",
-      "value": 30
+      "value": 37
     },
     {
       "name": "Rele queimado",
-      "value": 11
+      "value": 13
     },
     {
       "name": "Conex\u00e3o",
-      "value": 7
+      "value": 12
     },
     {
       "name": "Led queimada",
-      "value": 4
+      "value": 7
     },
     {
       "name": "Lampada queimada",
@@ -351,12 +381,16 @@
     {
       "name": "Cabo partido",
       "value": 1
+    },
+    {
+      "name": "Encontrado normal",
+      "value": 1
     }
   ],
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 49
+      "value": 66
     }
   ],
   "materials": {

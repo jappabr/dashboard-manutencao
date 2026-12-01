@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Itapecerica da Serra",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "31/10/2026 00:35",
-    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 8939.",
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "30/11/2026 20:28",
+    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 8939.",
     "ignoredObraRows": 8939
   },
   "summary": {
-    "totalClosed": 2722,
-    "ordersClosed": 1761,
-    "inspectionsClosed": 961,
-    "onTimeClosed": 2636,
-    "lateClosed": 86,
-    "onTimePct": 96.8,
+    "totalClosed": 3073,
+    "ordersClosed": 2013,
+    "inspectionsClosed": 1060,
+    "onTimeClosed": 2984,
+    "lateClosed": 89,
+    "onTimePct": 97.1,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 1051,
-    "latestMonthClosed": 357
+    "topOriginValue": 1241,
+    "latestMonthClosed": 351
   },
   "monthlyRows": [
     {
@@ -87,13 +87,13 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 233,
       "ordersClosed": 169,
       "inspectionsClosed": 64,
-      "onTime": 220,
-      "late": 13,
-      "slaPct": 94.4,
+      "onTime": 221,
+      "late": 12,
+      "slaPct": 94.8,
       "origins": {
-        "WhatsApp": 88,
+        "WhatsApp": 87,
         "Ronda": 66,
-        "Call Center": 72,
+        "Call Center": 73,
         "Prefeitura": 1,
         "Site": 6,
         "Outros": 0,
@@ -151,9 +151,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 1,
       "slaPct": 99.7,
       "origins": {
-        "WhatsApp": 96,
+        "WhatsApp": 97,
         "Ronda": 186,
-        "Call Center": 65,
+        "Call Center": 64,
         "Prefeitura": 1,
         "Site": 20,
         "Outros": 0,
@@ -207,9 +207,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 481,
       "ordersClosed": 235,
       "inspectionsClosed": 246,
-      "onTime": 466,
-      "late": 15,
-      "slaPct": 96.9,
+      "onTime": 467,
+      "late": 14,
+      "slaPct": 97.1,
       "origins": {
         "WhatsApp": 93,
         "Ronda": 282,
@@ -237,13 +237,13 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 267,
       "ordersClosed": 196,
       "inspectionsClosed": 71,
-      "onTime": 232,
-      "late": 35,
-      "slaPct": 86.9,
+      "onTime": 235,
+      "late": 32,
+      "slaPct": 88.0,
       "origins": {
-        "WhatsApp": 92,
+        "WhatsApp": 93,
         "Ronda": 95,
-        "Call Center": 70,
+        "Call Center": 69,
         "Prefeitura": 2,
         "Site": 8,
         "Outros": 0,
@@ -267,15 +267,15 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 383,
       "ordersClosed": 280,
       "inspectionsClosed": 103,
-      "onTime": 380,
-      "late": 3,
-      "slaPct": 99.2,
+      "onTime": 379,
+      "late": 4,
+      "slaPct": 99.0,
       "origins": {
-        "WhatsApp": 151,
+        "WhatsApp": 149,
         "Ronda": 105,
-        "Call Center": 97,
+        "Call Center": 98,
         "Prefeitura": 0,
-        "Site": 30,
+        "Site": 31,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -297,15 +297,45 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 357,
       "ordersClosed": 231,
       "inspectionsClosed": 126,
-      "onTime": 340,
-      "late": 17,
-      "slaPct": 95.2,
+      "onTime": 341,
+      "late": 16,
+      "slaPct": 95.5,
       "origins": {
-        "WhatsApp": 114,
+        "WhatsApp": 115,
         "Ronda": 126,
-        "Call Center": 87,
+        "Call Center": 86,
         "Prefeitura": 3,
         "Site": 27,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 351,
+      "ordersClosed": 252,
+      "inspectionsClosed": 99,
+      "onTime": 343,
+      "late": 8,
+      "slaPct": 97.7,
+      "origins": {
+        "WhatsApp": 90,
+        "Ronda": 190,
+        "Call Center": 54,
+        "Prefeitura": 1,
+        "Site": 16,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -326,11 +356,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topDefects": [
     {
       "name": "Conex\u00e3o",
-      "value": 933
+      "value": 1011
     },
     {
       "name": "Outros",
-      "value": 725
+      "value": 923
     },
     {
       "name": "Rele queimado",
@@ -338,15 +368,15 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     },
     {
       "name": "Encontrado normal",
-      "value": 448
+      "value": 488
     },
     {
       "name": "Nao informado",
-      "value": 248
+      "value": 277
     },
     {
       "name": "Cabo partido",
-      "value": 233
+      "value": 247
     },
     {
       "name": "Led queimada",
@@ -368,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 2207
+      "value": 2507
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 515
+      "value": 566
     }
   ],
   "materials": {

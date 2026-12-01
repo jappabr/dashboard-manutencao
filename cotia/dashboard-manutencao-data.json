@@ -2,23 +2,23 @@
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Cotia",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "31/10/2026 02:10",
-    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 1168.",
-    "ignoredObraRows": 1168
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "30/11/2026 23:53",
+    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 1171.",
+    "ignoredObraRows": 1171
   },
   "summary": {
-    "totalClosed": 5660,
-    "ordersClosed": 4904,
-    "inspectionsClosed": 756,
-    "onTimeClosed": 5657,
+    "totalClosed": 6336,
+    "ordersClosed": 5471,
+    "inspectionsClosed": 865,
+    "onTimeClosed": 6333,
     "lateClosed": 3,
-    "onTimePct": 99.9,
+    "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "WhatsApp",
-    "topOriginValue": 1961,
-    "latestMonthClosed": 705
+    "topOriginValue": 2096,
+    "latestMonthClosed": 676
   },
   "monthlyRows": [
     {
@@ -91,10 +91,10 @@
       "late": 1,
       "slaPct": 99.8,
       "origins": {
-        "WhatsApp": 203,
+        "WhatsApp": 205,
         "Ronda": 78,
-        "Call Center": 171,
-        "Prefeitura": 37,
+        "Call Center": 170,
+        "Prefeitura": 36,
         "Site": 14,
         "Outros": 0,
         "Nao informado": 0
@@ -121,9 +121,9 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 289,
+        "WhatsApp": 292,
         "Ronda": 69,
-        "Call Center": 287,
+        "Call Center": 284,
         "Prefeitura": 94,
         "Site": 71,
         "Outros": 0,
@@ -151,10 +151,10 @@
       "late": 2,
       "slaPct": 99.7,
       "origins": {
-        "WhatsApp": 206,
+        "WhatsApp": 207,
         "Ronda": 79,
         "Call Center": 243,
-        "Prefeitura": 91,
+        "Prefeitura": 90,
         "Site": 69,
         "Outros": 30,
         "Nao informado": 0
@@ -181,11 +181,11 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 280,
+        "WhatsApp": 279,
         "Ronda": 72,
         "Call Center": 197,
         "Prefeitura": 13,
-        "Site": 34,
+        "Site": 35,
         "Outros": 53,
         "Nao informado": 0
       },
@@ -211,9 +211,9 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 298,
+        "WhatsApp": 297,
         "Ronda": 106,
-        "Call Center": 210,
+        "Call Center": 211,
         "Prefeitura": 14,
         "Site": 46,
         "Outros": 0,
@@ -301,12 +301,42 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 195,
+        "WhatsApp": 196,
         "Ronda": 124,
-        "Call Center": 181,
+        "Call Center": 180,
         "Prefeitura": 137,
         "Site": 67,
         "Outros": 1,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 676,
+      "ordersClosed": 567,
+      "inspectionsClosed": 109,
+      "onTime": 676,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 130,
+        "Ronda": 109,
+        "Call Center": 206,
+        "Prefeitura": 162,
+        "Site": 69,
+        "Outros": 0,
         "Nao informado": 0
       },
       "plannedPmPct": 0,
@@ -326,53 +356,53 @@
   "topDefects": [
     {
       "name": "Limpeza de luminarias",
-      "value": 1821
+      "value": 2002
     },
     {
       "name": "Outros",
-      "value": 1386
+      "value": 1531
     },
     {
       "name": "Conex\u00e3o",
-      "value": 1076
+      "value": 1213
     },
     {
       "name": "Rele queimado",
-      "value": 794
-    },
-    {
-      "name": "Encontrado normal",
-      "value": 790
+      "value": 988
     },
     {
       "name": "Cabo partido",
-      "value": 760
+      "value": 876
+    },
+    {
+      "name": "Encontrado normal",
+      "value": 856
     },
     {
       "name": "Led queimada",
-      "value": 755
+      "value": 841
     },
     {
       "name": "Lampada queimada",
-      "value": 545
+      "value": 653
     },
     {
       "name": "Nao informado",
-      "value": 277
+      "value": 282
     },
     {
       "name": "Luminaria quebrada / vandalismo",
-      "value": 68
+      "value": 71
     }
   ],
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 5125
+      "value": 5796
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 535
+      "value": 540
     }
   ],
   "materials": {

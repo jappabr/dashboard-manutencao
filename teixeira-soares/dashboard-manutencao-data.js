@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Teixeira Soares",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "28/10/2026 17:05",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 636.",
-    "ignoredObraRows": 636
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "12/11/2026 20:40",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 660.",
+    "ignoredObraRows": 660
   },
   "summary": {
-    "totalClosed": 127,
-    "ordersClosed": 68,
-    "inspectionsClosed": 59,
-    "onTimeClosed": 127,
+    "totalClosed": 138,
+    "ordersClosed": 70,
+    "inspectionsClosed": 68,
+    "onTimeClosed": 138,
     "lateClosed": 0,
     "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 97,
-    "latestMonthClosed": 14
+    "topOriginValue": 106,
+    "latestMonthClosed": 11
   },
   "monthlyRows": [
     {
@@ -320,13 +320,43 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 11,
+      "ordersClosed": 2,
+      "inspectionsClosed": 9,
+      "onTime": 11,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 2,
+        "Ronda": 9,
+        "Call Center": 0,
+        "Prefeitura": 0,
+        "Site": 0,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Outros",
-      "value": 78
+      "value": 89
     },
     {
       "name": "Rele queimado",
@@ -364,7 +394,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 126
+      "value": 137
     },
     {
       "name": "N\u00c3O EXECUTADO",

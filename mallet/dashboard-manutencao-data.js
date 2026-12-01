@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Mallet",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "30/10/2026 22:31",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 699.",
-    "ignoredObraRows": 699
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "27/11/2026 12:41",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 1255.",
+    "ignoredObraRows": 1255
   },
   "summary": {
-    "totalClosed": 250,
-    "ordersClosed": 164,
-    "inspectionsClosed": 86,
-    "onTimeClosed": 250,
-    "lateClosed": 0,
-    "onTimePct": 100.0,
+    "totalClosed": 279,
+    "ordersClosed": 181,
+    "inspectionsClosed": 98,
+    "onTimeClosed": 278,
+    "lateClosed": 1,
+    "onTimePct": 99.6,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 130,
-    "latestMonthClosed": 35
+    "topOriginValue": 142,
+    "latestMonthClosed": 29
   },
   "monthlyRows": [
     {
@@ -121,11 +121,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 10,
+        "WhatsApp": 9,
         "Ronda": 36,
         "Call Center": 6,
         "Prefeitura": 0,
-        "Site": 3,
+        "Site": 4,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -147,9 +147,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 65,
       "ordersClosed": 56,
       "inspectionsClosed": 9,
-      "onTime": 65,
-      "late": 0,
-      "slaPct": 100.0,
+      "onTime": 64,
+      "late": 1,
+      "slaPct": 98.5,
       "origins": {
         "WhatsApp": 11,
         "Ronda": 49,
@@ -320,25 +320,55 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 29,
+      "ordersClosed": 17,
+      "inspectionsClosed": 12,
+      "onTime": 29,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 10,
+        "Ronda": 12,
+        "Call Center": 0,
+        "Prefeitura": 0,
+        "Site": 7,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Outros",
-      "value": 156
-    },
-    {
-      "name": "Rele queimado",
-      "value": 35
+      "value": 168
     },
     {
       "name": "Conex\u00e3o",
-      "value": 34
+      "value": 40
+    },
+    {
+      "name": "Rele queimado",
+      "value": 38
     },
     {
       "name": "Led queimada",
-      "value": 15
+      "value": 20
     },
     {
       "name": "Lampada queimada",
@@ -346,7 +376,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     },
     {
       "name": "Encontrado normal",
-      "value": 8
+      "value": 10
     },
     {
       "name": "Reator queimado",
@@ -354,25 +384,25 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     },
     {
       "name": "L\u00e2mpada acesa",
-      "value": 3
+      "value": 5
     },
     {
       "name": "Nao informado",
       "value": 1
     },
     {
-      "name": "Luminaria quebrada / vandalismo",
+      "name": "Cabo partido",
       "value": 1
     }
   ],
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 235
+      "value": 258
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 15
+      "value": 21
     }
   ],
   "materials": {

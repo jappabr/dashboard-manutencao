@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Nova Odessa",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "30/10/2026 14:50",
-    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 2311.",
-    "ignoredObraRows": 2311
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "27/11/2026 22:57",
+    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 2595.",
+    "ignoredObraRows": 2595
   },
   "summary": {
-    "totalClosed": 1144,
-    "ordersClosed": 283,
-    "inspectionsClosed": 861,
-    "onTimeClosed": 1128,
+    "totalClosed": 1295,
+    "ordersClosed": 356,
+    "inspectionsClosed": 939,
+    "onTimeClosed": 1279,
     "lateClosed": 16,
-    "onTimePct": 98.6,
+    "onTimePct": 98.8,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 882,
-    "latestMonthClosed": 192
+    "topOriginValue": 973,
+    "latestMonthClosed": 151
   },
   "monthlyRows": [
     {
@@ -320,41 +320,71 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 151,
+      "ordersClosed": 73,
+      "inspectionsClosed": 78,
+      "onTime": 151,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 23,
+        "Ronda": 91,
+        "Call Center": 13,
+        "Prefeitura": 10,
+        "Site": 14,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Conex\u00e3o",
-      "value": 294
+      "value": 343
     },
     {
       "name": "Rele queimado",
-      "value": 243
-    },
-    {
-      "name": "L\u00e2mpada acesa",
-      "value": 181
-    },
-    {
-      "name": "Outros",
-      "value": 177
+      "value": 310
     },
     {
       "name": "Cabo partido",
-      "value": 158
+      "value": 197
+    },
+    {
+      "name": "L\u00e2mpada acesa",
+      "value": 184
+    },
+    {
+      "name": "Outros",
+      "value": 179
     },
     {
       "name": "Lampada queimada",
-      "value": 100
+      "value": 133
+    },
+    {
+      "name": "Nao informado",
+      "value": 92
     },
     {
       "name": "Led queimada",
       "value": 89
-    },
-    {
-      "name": "Nao informado",
-      "value": 64
     },
     {
       "name": "Encontrado normal",
@@ -368,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 1078
+      "value": 1201
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 66
+      "value": 94
     }
   ],
   "materials": {

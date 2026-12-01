@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Palotina",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "30/10/2026 21:49",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 0.",
-    "ignoredObraRows": 0
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "27/11/2026 21:00",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 20.",
+    "ignoredObraRows": 20
   },
   "summary": {
-    "totalClosed": 347,
-    "ordersClosed": 278,
-    "inspectionsClosed": 69,
-    "onTimeClosed": 346,
+    "totalClosed": 389,
+    "ordersClosed": 295,
+    "inspectionsClosed": 94,
+    "onTimeClosed": 388,
     "lateClosed": 1,
     "onTimePct": 99.7,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Call Center",
-    "topOriginValue": 225,
-    "latestMonthClosed": 67
+    "topOriginValue": 240,
+    "latestMonthClosed": 42
   },
   "monthlyRows": [
     {
@@ -301,11 +301,41 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 3,
+        "WhatsApp": 2,
         "Ronda": 23,
         "Call Center": 35,
         "Prefeitura": 0,
-        "Site": 6,
+        "Site": 7,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 42,
+      "ordersClosed": 17,
+      "inspectionsClosed": 25,
+      "onTime": 42,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 0,
+        "Ronda": 25,
+        "Call Center": 15,
+        "Prefeitura": 0,
+        "Site": 2,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -326,23 +356,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topDefects": [
     {
       "name": "RESET CONTROLADOR",
-      "value": 148
+      "value": 152
     },
     {
       "name": "Outros",
-      "value": 117
+      "value": 142
     },
     {
       "name": "Rele queimado",
-      "value": 42
+      "value": 44
     },
     {
       "name": "Cabo partido",
-      "value": 16
+      "value": 23
     },
     {
       "name": "Conex\u00e3o",
-      "value": 15
+      "value": 19
     },
     {
       "name": "Encontrado normal",
@@ -350,7 +380,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     },
     {
       "name": "Lampada queimada",
-      "value": 5
+      "value": 6
     },
     {
       "name": "Nao informado",
@@ -368,7 +398,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 345
+      "value": 387
     },
     {
       "name": "N\u00c3O EXECUTADO",

@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Laranjeiras",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "29/10/2026 22:55",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 0.",
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "30/11/2026 21:00",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 0.",
     "ignoredObraRows": 0
   },
   "summary": {
-    "totalClosed": 158,
-    "ordersClosed": 70,
-    "inspectionsClosed": 88,
-    "onTimeClosed": 112,
-    "lateClosed": 46,
-    "onTimePct": 70.9,
+    "totalClosed": 178,
+    "ordersClosed": 71,
+    "inspectionsClosed": 107,
+    "onTimeClosed": 131,
+    "lateClosed": 47,
+    "onTimePct": 73.6,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 88,
-    "latestMonthClosed": 28
+    "topOriginValue": 107,
+    "latestMonthClosed": 20
   },
   "monthlyRows": [
     {
@@ -271,9 +271,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 4,
       "slaPct": 81.0,
       "origins": {
-        "WhatsApp": 3,
+        "WhatsApp": 2,
         "Ronda": 15,
-        "Call Center": 2,
+        "Call Center": 3,
         "Prefeitura": 0,
         "Site": 1,
         "Outros": 0,
@@ -320,29 +320,59 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 20,
+      "ordersClosed": 1,
+      "inspectionsClosed": 19,
+      "onTime": 19,
+      "late": 1,
+      "slaPct": 95.0,
+      "origins": {
+        "WhatsApp": 1,
+        "Ronda": 19,
+        "Call Center": 0,
+        "Prefeitura": 0,
+        "Site": 0,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Rele queimado",
-      "value": 97
+      "value": 111
     },
     {
       "name": "Conex\u00e3o",
-      "value": 19
+      "value": 21
     },
     {
       "name": "Nao informado",
-      "value": 15
+      "value": 16
     },
     {
       "name": "Outros",
-      "value": 11
+      "value": 12
     },
     {
       "name": "Cabo partido",
-      "value": 11
+      "value": 12
     },
     {
       "name": "Encontrado normal",
@@ -350,7 +380,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     },
     {
       "name": "Luminaria quebrada / vandalismo",
-      "value": 8
+      "value": 9
     },
     {
       "name": "Lampada queimada",
@@ -364,11 +394,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 144
+      "value": 163
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 14
+      "value": 15
     }
   ],
   "materials": {

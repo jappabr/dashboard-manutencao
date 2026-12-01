@@ -2,23 +2,23 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "metadata": {
     "sourceFile": "API SIIP - consulta SQL 160 - Guarapuava",
     "periodStart": "01/01/2026",
-    "periodEnd": "31/10/2026",
-    "generatedAt": "27/11/2026 17:01",
-    "lastCloseAt": "31/10/2026 02:23",
-    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 199.",
-    "ignoredObraRows": 199
+    "periodEnd": "30/11/2026",
+    "generatedAt": "01/12/2026 11:51",
+    "lastCloseAt": "30/11/2026 23:54",
+    "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 205.",
+    "ignoredObraRows": 205
   },
   "summary": {
-    "totalClosed": 1758,
-    "ordersClosed": 695,
-    "inspectionsClosed": 1063,
-    "onTimeClosed": 1758,
+    "totalClosed": 2010,
+    "ordersClosed": 788,
+    "inspectionsClosed": 1222,
+    "onTimeClosed": 2010,
     "lateClosed": 0,
     "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
-    "topOriginValue": 1292,
-    "latestMonthClosed": 285
+    "topOriginValue": 1462,
+    "latestMonthClosed": 252
   },
   "monthlyRows": [
     {
@@ -320,45 +320,75 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "modernizedPointsAccum": 0,
       "crosswalkCyclePointsMonth": 0,
       "specialProjectsMonth": 0
+    },
+    {
+      "monthKey": "2026-11",
+      "monthLabel": "Novembro/2026",
+      "totalClosed": 252,
+      "ordersClosed": 93,
+      "inspectionsClosed": 159,
+      "onTime": 252,
+      "late": 0,
+      "slaPct": 100.0,
+      "origins": {
+        "WhatsApp": 1,
+        "Ronda": 170,
+        "Call Center": 52,
+        "Prefeitura": 0,
+        "Site": 29,
+        "Outros": 0,
+        "Nao informado": 0
+      },
+      "plannedPmPct": 0,
+      "executedPmPct": 0,
+      "plannedPmQty": 0,
+      "executedPmQty": 0,
+      "installedLuminaires": 0,
+      "energyReductionKwh": 0,
+      "energyReductionPct": 0,
+      "modernizedPointsMonth": 0,
+      "modernizedPointsAccum": 0,
+      "crosswalkCyclePointsMonth": 0,
+      "specialProjectsMonth": 0
     }
   ],
   "topNeighborhoods": [],
   "topDefects": [
     {
       "name": "Rele queimado",
-      "value": 967
+      "value": 1087
     },
     {
       "name": "DESLIGAMENTO",
-      "value": 309
+      "value": 362
     },
     {
       "name": "Lampada queimada",
-      "value": 164
+      "value": 174
     },
     {
       "name": "EXECUTADO VIA RONDA",
-      "value": 90
+      "value": 120
     },
     {
       "name": "Led queimada",
-      "value": 75
+      "value": 89
     },
     {
       "name": "Conex\u00e3o",
-      "value": 71
+      "value": 83
     },
     {
       "name": "Outros",
-      "value": 54
+      "value": 61
     },
     {
       "name": "Encontrado normal",
-      "value": 22
+      "value": 28
     },
     {
       "name": "Reator queimado",
-      "value": 22
+      "value": 23
     },
     {
       "name": "Cabo partido",
@@ -368,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 1746
+      "value": 1996
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 12
+      "value": 14
     }
   ],
   "materials": {
