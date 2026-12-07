@@ -3,7 +3,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     "sourceFile": "API SIIP - consulta SQL 160 - Rebou\u00e7as",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "30/11/2026 11:27",
     "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 879.",
     "ignoredObraRows": 879

@@ -3,17 +3,17 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     "sourceFile": "API SIIP - consulta SQL 160 - Hortol\u00e2ndia",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "30/11/2026 20:41",
-    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 657.",
-    "ignoredObraRows": 657
+    "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 680.",
+    "ignoredObraRows": 680
   },
   "summary": {
     "totalClosed": 2817,
     "ordersClosed": 1341,
     "inspectionsClosed": 1476,
-    "onTimeClosed": 2817,
-    "lateClosed": 0,
+    "onTimeClosed": 2816,
+    "lateClosed": 1,
     "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
@@ -91,9 +91,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 8,
+        "WhatsApp": 9,
         "Ronda": 19,
-        "Call Center": 66,
+        "Call Center": 65,
         "Prefeitura": 0,
         "Site": 12,
         "Outros": 2,
@@ -267,9 +267,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 443,
       "ordersClosed": 201,
       "inspectionsClosed": 242,
-      "onTime": 443,
-      "late": 0,
-      "slaPct": 100.0,
+      "onTime": 442,
+      "late": 1,
+      "slaPct": 99.8,
       "origins": {
         "WhatsApp": 3,
         "Ronda": 242,
@@ -398,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 2776
+      "value": 2780
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 41
+      "value": 37
     }
   ],
   "materials": {

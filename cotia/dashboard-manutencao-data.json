@@ -3,7 +3,7 @@
     "sourceFile": "API SIIP - consulta SQL 160 - Cotia",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "30/11/2026 23:53",
     "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 1171.",
     "ignoredObraRows": 1171
@@ -17,7 +17,7 @@
     "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "WhatsApp",
-    "topOriginValue": 2096,
+    "topOriginValue": 2093,
     "latestMonthClosed": 676
   },
   "monthlyRows": [
@@ -121,9 +121,9 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 292,
+        "WhatsApp": 291,
         "Ronda": 69,
-        "Call Center": 284,
+        "Call Center": 285,
         "Prefeitura": 94,
         "Site": 71,
         "Outros": 0,
@@ -151,10 +151,10 @@
       "late": 2,
       "slaPct": 99.7,
       "origins": {
-        "WhatsApp": 207,
+        "WhatsApp": 206,
         "Ronda": 79,
         "Call Center": 243,
-        "Prefeitura": 90,
+        "Prefeitura": 91,
         "Site": 69,
         "Outros": 30,
         "Nao informado": 0
@@ -183,9 +183,9 @@
       "origins": {
         "WhatsApp": 279,
         "Ronda": 72,
-        "Call Center": 197,
+        "Call Center": 198,
         "Prefeitura": 13,
-        "Site": 35,
+        "Site": 34,
         "Outros": 53,
         "Nao informado": 0
       },
@@ -211,9 +211,9 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 297,
+        "WhatsApp": 298,
         "Ronda": 106,
-        "Call Center": 211,
+        "Call Center": 210,
         "Prefeitura": 14,
         "Site": 46,
         "Outros": 0,
@@ -241,9 +241,9 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 282,
+        "WhatsApp": 281,
         "Ronda": 101,
-        "Call Center": 263,
+        "Call Center": 264,
         "Prefeitura": 86,
         "Site": 46,
         "Outros": 21,
@@ -273,8 +273,8 @@
       "origins": {
         "WhatsApp": 208,
         "Ronda": 128,
-        "Call Center": 282,
-        "Prefeitura": 134,
+        "Call Center": 283,
+        "Prefeitura": 133,
         "Site": 50,
         "Outros": 0,
         "Nao informado": 0
@@ -301,11 +301,11 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 196,
+        "WhatsApp": 195,
         "Ronda": 124,
         "Call Center": 180,
         "Prefeitura": 137,
-        "Site": 67,
+        "Site": 68,
         "Outros": 1,
         "Nao informado": 0
       },
@@ -333,9 +333,9 @@
       "origins": {
         "WhatsApp": 130,
         "Ronda": 109,
-        "Call Center": 206,
-        "Prefeitura": 162,
-        "Site": 69,
+        "Call Center": 204,
+        "Prefeitura": 161,
+        "Site": 72,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -356,11 +356,11 @@
   "topDefects": [
     {
       "name": "Limpeza de luminarias",
-      "value": 2002
+      "value": 2003
     },
     {
       "name": "Outros",
-      "value": 1531
+      "value": 1532
     },
     {
       "name": "Conex\u00e3o",
@@ -368,11 +368,11 @@
     },
     {
       "name": "Rele queimado",
-      "value": 988
+      "value": 989
     },
     {
       "name": "Cabo partido",
-      "value": 876
+      "value": 877
     },
     {
       "name": "Encontrado normal",
@@ -380,7 +380,7 @@
     },
     {
       "name": "Led queimada",
-      "value": 841
+      "value": 842
     },
     {
       "name": "Lampada queimada",
@@ -388,7 +388,7 @@
     },
     {
       "name": "Nao informado",
-      "value": 282
+      "value": 278
     },
     {
       "name": "Luminaria quebrada / vandalismo",
@@ -398,11 +398,11 @@
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 5796
+      "value": 5805
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 540
+      "value": 531
     }
   ],
   "materials": {

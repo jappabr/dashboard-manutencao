@@ -3,7 +3,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     "sourceFile": "API SIIP - consulta SQL 160 - Nova Odessa",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "27/11/2026 22:57",
     "coverageNote": "Fechamentos registrados em Mar\u00e7o/2026, Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 2595.",
     "ignoredObraRows": 2595
@@ -301,11 +301,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 1,
       "slaPct": 99.5,
       "origins": {
-        "WhatsApp": 13,
+        "WhatsApp": 14,
         "Ronda": 146,
         "Call Center": 9,
         "Prefeitura": 13,
-        "Site": 11,
+        "Site": 10,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -398,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 1201
+      "value": 1200
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 94
+      "value": 95
     }
   ],
   "materials": {

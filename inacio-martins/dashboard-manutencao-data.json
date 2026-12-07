@@ -3,7 +3,7 @@
     "sourceFile": "API SIIP - consulta SQL 160 - In\u00e1cio Martins",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "19/11/2026 15:45",
     "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 1034.",
     "ignoredObraRows": 1034
@@ -12,9 +12,9 @@
     "totalClosed": 175,
     "ordersClosed": 90,
     "inspectionsClosed": 85,
-    "onTimeClosed": 171,
-    "lateClosed": 4,
-    "onTimePct": 97.7,
+    "onTimeClosed": 174,
+    "lateClosed": 1,
+    "onTimePct": 99.4,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
     "topOriginValue": 110,
@@ -207,9 +207,9 @@
       "totalClosed": 22,
       "ordersClosed": 14,
       "inspectionsClosed": 8,
-      "onTime": 20,
-      "late": 2,
-      "slaPct": 90.9,
+      "onTime": 22,
+      "late": 0,
+      "slaPct": 100.0,
       "origins": {
         "WhatsApp": 8,
         "Ronda": 8,
@@ -267,9 +267,9 @@
       "totalClosed": 21,
       "ordersClosed": 10,
       "inspectionsClosed": 11,
-      "onTime": 20,
-      "late": 1,
-      "slaPct": 95.2,
+      "onTime": 21,
+      "late": 0,
+      "slaPct": 100.0,
       "origins": {
         "WhatsApp": 6,
         "Ronda": 11,
@@ -398,11 +398,11 @@
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 166
+      "value": 170
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 9
+      "value": 5
     }
   ],
   "materials": {

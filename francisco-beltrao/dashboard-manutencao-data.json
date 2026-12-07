@@ -3,7 +3,7 @@
     "sourceFile": "API SIIP - consulta SQL 160 - Francisco Beltr\u00e3o",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "30/11/2026 20:39",
     "coverageNote": "Fechamentos registrados em Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 3372.",
     "ignoredObraRows": 3372
@@ -12,12 +12,12 @@
     "totalClosed": 2412,
     "ordersClosed": 1560,
     "inspectionsClosed": 852,
-    "onTimeClosed": 2262,
-    "lateClosed": 150,
+    "onTimeClosed": 2263,
+    "lateClosed": 149,
     "onTimePct": 93.8,
     "uniqueNeighborhoods": 0,
     "topOriginName": "WhatsApp",
-    "topOriginValue": 1136,
+    "topOriginValue": 1138,
     "latestMonthClosed": 338
   },
   "monthlyRows": [
@@ -177,9 +177,9 @@
       "totalClosed": 280,
       "ordersClosed": 151,
       "inspectionsClosed": 129,
-      "onTime": 241,
-      "late": 39,
-      "slaPct": 86.1,
+      "onTime": 239,
+      "late": 41,
+      "slaPct": 85.4,
       "origins": {
         "WhatsApp": 121,
         "Ronda": 129,
@@ -207,9 +207,9 @@
       "totalClosed": 416,
       "ordersClosed": 231,
       "inspectionsClosed": 185,
-      "onTime": 412,
-      "late": 4,
-      "slaPct": 99.0,
+      "onTime": 414,
+      "late": 2,
+      "slaPct": 99.5,
       "origins": {
         "WhatsApp": 166,
         "Ronda": 185,
@@ -237,9 +237,9 @@
       "totalClosed": 361,
       "ordersClosed": 222,
       "inspectionsClosed": 139,
-      "onTime": 357,
-      "late": 4,
-      "slaPct": 98.9,
+      "onTime": 359,
+      "late": 2,
+      "slaPct": 99.4,
       "origins": {
         "WhatsApp": 161,
         "Ronda": 139,
@@ -267,13 +267,13 @@
       "totalClosed": 319,
       "ordersClosed": 256,
       "inspectionsClosed": 63,
-      "onTime": 311,
-      "late": 8,
-      "slaPct": 97.5,
+      "onTime": 310,
+      "late": 9,
+      "slaPct": 97.2,
       "origins": {
-        "WhatsApp": 186,
+        "WhatsApp": 188,
         "Ronda": 63,
-        "Call Center": 28,
+        "Call Center": 26,
         "Prefeitura": 3,
         "Site": 39,
         "Outros": 0,
@@ -398,11 +398,11 @@
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 2360
+      "value": 2363
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 52
+      "value": 49
     }
   ],
   "materials": {

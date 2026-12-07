@@ -3,7 +3,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     "sourceFile": "API SIIP - consulta SQL 160 - Mallet",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "27/11/2026 12:41",
     "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 1255.",
     "ignoredObraRows": 1255
@@ -12,9 +12,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     "totalClosed": 279,
     "ordersClosed": 181,
     "inspectionsClosed": 98,
-    "onTimeClosed": 278,
-    "lateClosed": 1,
-    "onTimePct": 99.6,
+    "onTimeClosed": 279,
+    "lateClosed": 0,
+    "onTimePct": 100.0,
     "uniqueNeighborhoods": 0,
     "topOriginName": "Ronda",
     "topOriginValue": 142,
@@ -147,9 +147,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "totalClosed": 65,
       "ordersClosed": 56,
       "inspectionsClosed": 9,
-      "onTime": 64,
-      "late": 1,
-      "slaPct": 98.5,
+      "onTime": 65,
+      "late": 0,
+      "slaPct": 100.0,
       "origins": {
         "WhatsApp": 11,
         "Ronda": 49,
@@ -398,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 258
+      "value": 261
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 21
+      "value": 18
     }
   ],
   "materials": {

@@ -3,7 +3,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     "sourceFile": "API SIIP - consulta SQL 160 - Irati",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "30/11/2026 23:44",
     "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 5920.",
     "ignoredObraRows": 5920
@@ -151,11 +151,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 42,
+        "WhatsApp": 41,
         "Ronda": 136,
         "Call Center": 63,
         "Prefeitura": 0,
-        "Site": 9,
+        "Site": 10,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -271,9 +271,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 49,
+        "WhatsApp": 48,
         "Ronda": 60,
-        "Call Center": 46,
+        "Call Center": 47,
         "Prefeitura": 0,
         "Site": 9,
         "Outros": 0,
@@ -398,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 1512
+      "value": 1508
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 38
+      "value": 42
     }
   ],
   "materials": {

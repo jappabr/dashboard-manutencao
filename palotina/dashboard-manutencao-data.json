@@ -3,7 +3,7 @@
     "sourceFile": "API SIIP - consulta SQL 160 - Palotina",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "27/11/2026 21:00",
     "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 20.",
     "ignoredObraRows": 20
@@ -301,11 +301,11 @@
       "late": 0,
       "slaPct": 100.0,
       "origins": {
-        "WhatsApp": 2,
+        "WhatsApp": 3,
         "Ronda": 23,
         "Call Center": 35,
         "Prefeitura": 0,
-        "Site": 7,
+        "Site": 6,
         "Outros": 0,
         "Nao informado": 0
       },

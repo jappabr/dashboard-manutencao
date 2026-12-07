@@ -3,7 +3,7 @@ window.DASHBOARD_MANUTENCAO_DATA = {
     "sourceFile": "API SIIP - consulta SQL 160 - Guarapuava",
     "periodStart": "01/01/2026",
     "periodEnd": "30/11/2026",
-    "generatedAt": "01/12/2026 11:51",
+    "generatedAt": "07/12/2026 10:00",
     "lastCloseAt": "30/11/2026 23:54",
     "coverageNote": "Fechamentos registrados em Abril/2026, Maio/2026, Junho/2026, Julho/2026, Agosto/2026, Setembro/2026, Outubro/2026, Novembro/2026. Prazo considerado: 3 dias. Registros de obra ignorados: 205.",
     "ignoredObraRows": 205
@@ -243,9 +243,9 @@ window.DASHBOARD_MANUTENCAO_DATA = {
       "origins": {
         "WhatsApp": 1,
         "Ronda": 187,
-        "Call Center": 37,
+        "Call Center": 38,
         "Prefeitura": 1,
-        "Site": 11,
+        "Site": 10,
         "Outros": 0,
         "Nao informado": 0
       },
@@ -398,11 +398,11 @@ window.DASHBOARD_MANUTENCAO_DATA = {
   "topServices": [
     {
       "name": "EXECUTADO",
-      "value": 1996
+      "value": 1997
     },
     {
       "name": "N\u00c3O EXECUTADO",
-      "value": 14
+      "value": 13
     }
   ],
   "materials": {
